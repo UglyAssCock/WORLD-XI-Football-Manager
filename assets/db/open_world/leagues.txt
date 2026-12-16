@@ -1,0 +1,137 @@
+# World XI Open World database - domestic league pyramids
+# Format: CODE|Tier|Name|Clubs|Legs|AutoPromoted|PlayoffTeams|Relegated|RelegationPlayoff(0/1)|ExtendedOnly(0/1)|ForeignLimit(-1 = none)|Reputation(1-100)
+# AutoPromoted: clubs promoted automatically to the tier above.
+# PlayoffTeams: clubs after the automatic places that contest a promotion play-off (one winner).
+# RelegationPlayoff=1: the club finishing just above the relegation zone meets the lower tier's play-off winner over two legs.
+# Nations not listed here receive a pyramid generated from their league strength.
+# Each division is modelled as a single national table; regionalised divisions are consolidated.
+ENG|1|Premier League|20|2|0|0|3|0|0|-1|98
+ENG|2|Championship|24|2|2|4|3|0|0|-1|72
+ENG|3|League One|24|2|2|4|4|0|0|-1|55
+ENG|4|League Two|24|2|3|4|2|0|1|-1|44
+ENG|5|National League|24|2|1|4|0|0|1|-1|32
+ESP|1|La Liga|20|2|0|0|3|0|0|3|95
+ESP|2|Segunda División|22|2|2|4|4|0|0|3|66
+ESP|3|Primera Federación|20|2|3|4|5|0|1|3|44
+ESP|4|Segunda Federación|20|2|4|4|0|0|1|3|30
+GER|1|Bundesliga|18|2|0|0|2|1|0|-1|92
+GER|2|2. Bundesliga|18|2|2|1|2|1|0|-1|70
+GER|3|3. Liga|20|2|2|1|4|0|0|-1|52
+GER|4|Regionalliga|18|2|4|0|0|0|1|-1|34
+ITA|1|Serie A|20|2|0|0|3|0|0|-1|90
+ITA|2|Serie B|20|2|2|4|4|0|0|-1|66
+ITA|3|Serie C|20|2|3|4|4|0|0|-1|46
+ITA|4|Serie D|20|2|4|0|0|0|1|-1|30
+FRA|1|Ligue 1|18|2|0|0|2|1|0|-1|86
+FRA|2|Ligue 2|18|2|2|3|3|0|0|-1|62
+FRA|3|Championnat National|18|2|2|1|4|0|0|-1|42
+FRA|4|National 2|18|2|4|0|0|0|1|-1|30
+POR|1|Liga Portugal|18|2|0|0|2|1|0|-1|76
+POR|2|Liga Portugal 2|18|2|2|1|2|0|0|-1|50
+POR|3|Liga 3|18|2|2|0|0|0|1|-1|32
+NED|1|Eredivisie|18|2|0|0|2|1|0|-1|72
+NED|2|Eerste Divisie|20|2|1|6|0|0|0|-1|48
+BEL|1|Pro League|16|2|0|0|2|0|0|-1|68
+BEL|2|Challenger Pro League|16|2|2|0|2|0|0|-1|46
+BEL|3|National Division 1|16|2|2|0|0|0|1|-1|30
+TUR|1|Süper Lig|18|2|0|0|3|0|0|-1|68
+TUR|2|1. Lig|20|2|2|4|4|0|0|-1|46
+TUR|3|2. Lig|20|2|4|0|0|0|1|-1|30
+SCO|1|Premiership|12|3|0|0|1|1|0|-1|56
+SCO|2|Championship|10|4|1|3|1|1|0|-1|38
+SCO|3|League One|10|4|1|0|1|0|0|-1|28
+SCO|4|League Two|10|4|1|0|0|0|1|-1|22
+AUT|1|Bundesliga|12|3|0|0|1|0|0|-1|62
+AUT|2|2. Liga|16|2|1|0|0|0|0|-1|40
+SUI|1|Super League|12|3|0|0|1|1|0|-1|60
+SUI|2|Challenge League|10|4|1|1|0|0|0|-1|40
+GRE|1|Super League|14|2|0|0|2|0|0|-1|52
+GRE|2|Super League 2|16|2|2|0|0|0|0|-1|32
+DEN|1|Superliga|12|3|0|0|2|0|0|-1|56
+DEN|2|1st Division|12|3|2|0|0|0|0|-1|36
+NOR|1|Eliteserien|16|2|0|0|2|1|0|-1|52
+NOR|2|OBOS-ligaen|16|2|2|4|0|0|0|-1|34
+SWE|1|Allsvenskan|16|2|0|0|2|1|0|-1|52
+SWE|2|Superettan|16|2|2|1|0|0|0|-1|34
+POL|1|Ekstraklasa|18|2|0|0|3|0|0|-1|52
+POL|2|I Liga|18|2|2|4|0|0|0|-1|34
+CZE|1|Chance Liga|16|2|0|0|2|0|0|-1|52
+CZE|2|Národní liga|16|2|2|0|0|0|0|-1|32
+CRO|1|HNL|10|4|0|0|1|0|0|-1|50
+CRO|2|Prva NL|12|3|1|0|0|0|0|-1|30
+SRB|1|Super Liga|16|2|0|0|2|0|0|-1|46
+SRB|2|Prva Liga|16|2|2|0|0|0|0|-1|28
+UKR|1|Premier League|16|2|0|0|2|1|0|-1|50
+UKR|2|Persha Liha|16|2|2|1|0|0|0|-1|30
+RUS|1|Premier League|16|2|0|0|2|1|0|-1|56
+RUS|2|First League|18|2|2|1|0|0|0|-1|36
+ROU|1|SuperLiga|16|2|0|0|2|1|0|-1|46
+ROU|2|Liga II|20|2|2|1|0|0|0|-1|28
+HUN|1|NB I|12|3|0|0|2|0|0|-1|42
+HUN|2|NB II|16|2|2|0|0|0|0|-1|26
+ISR|1|Premier League|14|2|0|0|2|0|0|-1|44
+ISR|2|Liga Leumit|16|2|2|0|0|0|0|-1|26
+BRA|1|Série A|20|2|0|0|4|0|0|9|82
+BRA|2|Série B|20|2|4|0|4|0|0|9|56
+BRA|3|Série C|20|2|4|0|0|0|1|9|36
+ARG|1|Liga Profesional|28|1|0|0|2|0|0|6|80
+ARG|2|Primera Nacional|20|2|1|4|0|0|0|6|46
+COL|1|Primera A|20|2|0|0|2|0|0|4|54
+COL|2|Primera B|16|2|2|0|0|0|0|4|30
+CHI|1|Primera División|16|2|0|0|2|0|0|6|46
+CHI|2|Primera B|16|2|1|4|0|0|0|6|28
+URU|1|Primera División|16|2|0|0|3|0|0|4|50
+URU|2|Segunda División|14|2|2|4|0|0|0|4|28
+ECU|1|LigaPro Serie A|16|2|0|0|2|0|0|6|50
+ECU|2|LigaPro Serie B|10|2|2|0|0|0|0|6|26
+PAR|1|Primera División|12|2|0|0|2|0|0|6|42
+PAR|2|División Intermedia|16|2|2|0|0|0|0|6|24
+PER|1|Liga 1|18|2|0|0|3|0|0|6|42
+PER|2|Liga 2|14|2|1|4|0|0|0|6|24
+MEX|1|Liga MX|18|2|0|0|0|0|0|9|70
+MEX|2|Liga de Expansión|16|2|0|0|0|0|0|9|40
+USA|1|Major League Soccer|30|1|0|0|0|0|0|8|62
+USA|2|USL Championship|24|2|0|0|0|0|0|-1|38
+CAN|1|Premier League|8|4|0|0|0|0|0|7|36
+JPN|1|J1 League|20|2|0|0|3|0|0|5|66
+JPN|2|J2 League|20|2|2|4|3|0|0|5|44
+JPN|3|J3 League|20|2|2|4|0|0|0|5|30
+KOR|1|K League 1|12|3|0|0|1|1|0|5|58
+KOR|2|K League 2|14|3|1|3|0|0|0|5|36
+CHN|1|Super League|16|2|0|0|2|0|0|5|50
+CHN|2|League One|16|2|2|0|0|0|0|5|32
+KSA|1|Pro League|18|2|0|0|3|0|0|10|66
+KSA|2|First Division|18|2|2|4|0|0|0|10|36
+UAE|1|Pro League|14|2|0|0|2|0|0|5|50
+UAE|2|First Division|14|2|2|0|0|0|0|5|28
+QAT|1|Stars League|12|2|0|0|1|1|0|6|46
+QAT|2|Second Division|10|2|1|0|0|0|0|6|24
+IRN|1|Pro League|16|2|0|0|2|0|0|2|50
+IRN|2|Azadegan League|18|2|2|0|0|0|0|2|30
+AUS|1|A-League|12|3|0|0|0|0|0|5|46
+ALG|1|Ligue Professionnelle 1|16|2|0|0|3|0|0|3|46
+ALG|2|Ligue 2|16|2|3|0|3|0|0|3|30
+ALG|3|Inter-Régions|16|2|3|0|0|0|1|0|20
+MAR|1|Botola Pro|16|2|0|0|2|0|0|5|56
+MAR|2|Botola 2|16|2|2|0|0|0|0|5|32
+TUN|1|Ligue Professionnelle 1|16|2|0|0|2|0|0|4|48
+TUN|2|Ligue 2|16|2|2|0|0|0|0|4|28
+EGY|1|Premier League|18|2|0|0|3|0|0|5|56
+EGY|2|Second Division A|18|2|3|0|0|0|0|5|32
+RSA|1|Premiership|16|2|0|0|1|1|0|5|50
+RSA|2|Championship|16|2|1|1|0|0|0|5|30
+NGA|1|Professional Football League|20|2|0|0|4|0|0|3|38
+NGA|2|National League|16|2|4|0|0|0|0|3|22
+GHA|1|Premier League|18|2|0|0|3|0|0|3|36
+GHA|2|Division One|16|2|3|0|0|0|0|3|20
+SEN|1|Ligue 1|14|2|0|0|2|0|0|3|32
+CIV|1|Ligue 1|14|2|0|0|2|0|0|3|38
+CMR|1|Elite One|16|2|0|0|2|0|0|3|36
+COD|1|Linafoot|16|2|0|0|2|0|0|3|40
+IND|1|Super League|13|2|0|0|0|0|0|6|30
+IDN|1|Super League|18|2|0|0|3|0|0|6|34
+THA|1|Thai League 1|16|2|0|0|3|0|0|7|34
+VIE|1|V.League 1|14|2|0|0|1|0|0|3|30
+MAS|1|Super League|13|2|0|0|0|0|0|9|28
+UZB|1|Super League|16|2|0|0|2|0|0|5|38
+IRQ|1|Stars League|20|2|0|0|3|0|0|5|34

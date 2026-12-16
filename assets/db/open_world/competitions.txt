@@ -1,0 +1,34 @@
+# World XI Open World database - continental and international competitions
+# Names are descriptive; editable through the in-game database editor or a database pack.
+#
+# CLUB|Confed|Key|Name|Short|Tier|MainSize|Format(swiss/groups/knockout)|Slot bands by nation rank|ProtectedDirectEntrants|StartMonth|Reputation|PrizePool(EUR millions)|SwissMatches
+CLUB|UEFA|ucl|European Champions League|ECL|1|36|swiss|4,4,4,4,3,2,2,2,2,2,1*45|28|9|100|2400|8
+CLUB|UEFA|uel|European League|EL|2|36|swiss|2,2,2,2,2,2,1*49|24|9|78|560|8
+CLUB|UEFA|uecl|European Conference League|ECONF|3|36|swiss|1*55|20|9|60|280|6
+CLUB|CONMEBOL|lib|South American Libertadores Cup|LIB|1|32|groups|6,6,4,4,4,4,4,4,4,4|24|2|82|260|0
+CLUB|CONMEBOL|sud|South American Sudamericana Cup|SUD|2|32|groups|6,6,4,4,4,4,4,4,4,4|24|3|60|90|0
+CLUB|CONCACAF|ccc|North & Central American Champions Cup|NCC|1|16|knockout|5,5,3,3,2,2,1*29|8|2|60|20|0
+CLUB|CAF|cafcl|African Champions League|ACL|1|16|groups|2*12,1*42|10|9|64|30|0
+CLUB|CAF|cafcc|African Confederation Cup|ACC|2|16|groups|1*54|10|9|48|14|0
+CLUB|AFC|aclelite|Asian Champions League Elite|ACLE|1|24|swiss|3,3,3,3,2,2,2,2,2,2,1*36|16|9|70|60|8
+CLUB|AFC|acl2|Asian Champions League Two|ACL2|2|32|groups|1*46|24|9|48|16|0
+CLUB|AFC|aclchal|Asian Challenge League|ACHL|3|16|groups|1*46|8|10|30|4|0
+CLUB|OFC|ofccl|Oceania Champions League|OCL|1|8|groups|2*11|4|2|30|3|0
+#
+# SUPER|Confed|Key|Name|Comp A|Comp B|Month
+SUPER|UEFA|uefasc|European Super Cup|ucl|uel|8
+SUPER|CONMEBOL|recopa|South American Recopa|lib|sud|2
+SUPER|CAF|cafsc|African Super Cup|cafcl|cafcc|9
+#
+# WORLDCLUB|Key|Name|PeriodYears|FirstYear|Month|Size|Slots per confederation|Reputation|PrizePool
+WORLDCLUB|icc|World Intercontinental Cup|1|2026|12|6|UEFA:1,CONMEBOL:1,CONCACAF:1,CAF:1,AFC:1,OFC:1|80|40
+WORLDCLUB|cwc|World Club Cup|4|2029|6|32|UEFA:12,CONMEBOL:6,CONCACAF:4,CAF:4,AFC:5,OFC:1|95|1000
+#
+# NATION|Key|Name|Confed(WORLD for global)|PeriodYears|FirstYear|Month|FinalsSize|Qualification(groups/elo/invite)|QualStartYearsBefore|QualStartMonth|Slots|Reputation
+NATION|wc|World Cup|WORLD|4|2030|6|48|groups|2|9|UEFA:16,CAF:10,AFC:8,CONMEBOL:6,CONCACAF:6,OFC:2|100
+NATION|euro|European Championship|UEFA|4|2028|6|24|groups|1|3|UEFA:24|90
+NATION|copa|Copa of the Americas|CONMEBOL|4|2028|6|16|invite|0|0|CONMEBOL:10,CONCACAF:6|85
+NATION|afcon|Africa Nations Cup|CAF|2|2027|6|24|groups|1|9|CAF:24|80
+NATION|asian|Asian Nations Cup|AFC|4|2027|1|24|groups|2|9|AFC:24|72
+NATION|gold|North & Central American Gold Cup|CONCACAF|2|2027|6|16|groups|1|9|CONCACAF:16|66
+NATION|ofcnc|Oceania Nations Cup|OFC|4|2028|6|8|elo|0|0|OFC:8|40

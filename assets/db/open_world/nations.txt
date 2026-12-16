@@ -1,0 +1,220 @@
+# World XI Open World database - nations (all 211 FIFA member associations)
+# Format: CODE|Name|Confederation|ClubLeagueStrength(1-100)|NationalTeamStrength(1-100)|NamePools|SeasonStartMonth|Cities
+# Strength values are original game-balance estimates, not official rankings.
+# --- UEFA ---
+ALB|Albania|UEFA|34|52|alb|8|Tirana,Durrës,Shkodër,Elbasan,Vlorë,Korçë,Fier,Berat,Lushnjë,Kavajë,Kukës,Laç
+AND|Andorra|UEFA|10|18|es:70,fr:30|9|Andorra la Vella,Escaldes,Encamp,Sant Julià,La Massana,Ordino,Canillo
+ARM|Armenia|UEFA|30|42|cauc|7|Yerevan,Gyumri,Vanadzor,Abovyan,Hrazdan,Ararat,Gavar,Ijevan,Artashat,Alashkert
+AUT|Austria|UEFA|62|72|de:85,yu:15|7|Vienna,Graz,Linz,Salzburg,Innsbruck,Klagenfurt,Villach,Wels,St. Pölten,Dornbirn,Wolfsberg,Hartberg,Altach,Ried,Lustenau,Kapfenberg,Horn,Amstetten,Steyr,Leoben,Bregenz,Wiener Neustadt
+AZE|Azerbaijan|UEFA|36|40|tr|8|Baku,Ganja,Sumqayit,Mingachevir,Lankaran,Shamakhi,Qabala,Zira,Imishli,Shusha,Nakhchivan,Agdam
+BLR|Belarus|UEFA|33|40|slav|3|Minsk,Gomel,Mogilev,Vitebsk,Grodno,Brest,Borisov,Soligorsk,Baranovichi,Bobruisk,Pinsk,Zhodino,Slutsk,Molodechno
+BEL|Belgium|UEFA|66|82|nl:50,fr:35,fwa:15|7|Brussels,Antwerp,Ghent,Bruges,Liège,Charleroi,Genk,Leuven,Mechelen,Kortrijk,Mons,Waregem,Sint-Truiden,Ostend,Eupen,Westerlo,Lommel,Beveren,Lokeren,Deinze,Roeselare,Namur,Seraing,Hasselt
+BIH|Bosnia and Herzegovina|UEFA|35|55|yu|7|Sarajevo,Banja Luka,Tuzla,Zenica,Mostar,Bihać,Široki Brijeg,Zvornik,Doboj,Brčko,Gradačac,Bijeljina
+BUL|Bulgaria|UEFA|40|46|slav|7|Sofia,Plovdiv,Varna,Burgas,Ruse,Stara Zagora,Pleven,Lovech,Razgrad,Vratsa,Montana,Haskovo,Sliven,Pernik,Botevgrad,Blagoevgrad
+CRO|Croatia|UEFA|50|78|yu|7|Zagreb,Split,Rijeka,Osijek,Zadar,Pula,Varaždin,Šibenik,Velika Gorica,Čakovec,Koprivnica,Vinkovci,Dubrovnik,Sesvete,Karlovac,Vukovar
+CYP|Cyprus|UEFA|42|38|gr|8|Nicosia,Limassol,Larnaca,Paphos,Paralimni,Famagusta,Aradippou,Achna,Dali,Ypsonas
+CZE|Czechia|UEFA|52|66|wsl|7|Prague,Brno,Ostrava,Plzeň,Liberec,Olomouc,Zlín,Jablonec,Teplice,Hradec Králové,Pardubice,Karviná,Mladá Boleslav,České Budějovice,Jihlava,Opava,Příbram,Uherské Hradiště
+DEN|Denmark|UEFA|56|74|nord|7|Copenhagen,Aarhus,Odense,Aalborg,Esbjerg,Randers,Vejle,Horsens,Silkeborg,Herning,Brøndby,Lyngby,Viborg,Næstved,Hvidovre,Kolding,Fredericia,Hillerød,Helsingør,Hobro
+ENG|England|UEFA|98|88|en:72,fwa:8,waf:8,car:6,fr:6|8|London,Manchester,Liverpool,Birmingham,Leeds,Newcastle,Sheffield,Bristol,Nottingham,Leicester,Southampton,Brighton,Portsmouth,Norwich,Ipswich,Derby,Coventry,Stoke,Hull,Middlesbrough,Sunderland,Reading,Plymouth,Bolton,Blackburn,Preston,Burnley,Wigan,Barnsley,Huddersfield,Bradford,Oxford,Cambridge,Luton,Swindon,Peterborough,Northampton,Wolverhampton,West Bromwich,Watford,Bournemouth,Exeter,Cheltenham,Gillingham,Charlton,Millwall,Brentford,Fulham,Crewe,Walsall,Doncaster,Rotherham,Blackpool,Carlisle,York,Lincoln,Colchester,Wycombe,Stevenage,Crawley,Mansfield,Grimsby,Scunthorpe,Chesterfield,Tranmere,Shrewsbury,Port Vale,Burton,Barrow,Harrogate,Salford,Accrington,Morecambe,Fleetwood,Southend,Torquay,Yeovil,Hartlepool,Halifax,Stafford,Aldershot,Woking,Maidstone,Dagenham,Boreham Wood,Eastleigh,Solihull,Altrincham,Gateshead,Oldham,Rochdale,Stockport,Bury,Macclesfield,Chester,Kidderminster,Hereford,Worcester,Gloucester,Bath,Weymouth,Dover,Ebbsfleet,Barnet,Bromley,Sutton,Kettering,Tamworth,Hednesford,Darlington,Scarborough,Spennymoor,Blyth,Chorley,Southport,Telford,Boston,King's Lynn,Hemel Hempstead,Dartford,Welling,Havant,Slough,Braintree,Chelmsford,St Albans,Hungerford,Truro
+EST|Estonia|UEFA|24|30|balt|3|Tallinn,Tartu,Narva,Pärnu,Kohtla-Järve,Viljandi,Rakvere,Kuressaare,Paide,Maardu,Sillamäe,Võru
+FRO|Faroe Islands|UEFA|20|24|nord|3|Tórshavn,Klaksvík,Runavík,Tvøroyri,Fuglafjørður,Vágur,Sandavágur,Sørvágur,Gøta,Toftir
+FIN|Finland|UEFA|33|48|nord|4|Helsinki,Espoo,Tampere,Vantaa,Turku,Oulu,Jyväskylä,Lahti,Kuopio,Pori,Seinäjoki,Vaasa,Mariehamn,Rovaniemi,Kotka,Lappeenranta
+FRA|France|UEFA|86|90|fr:62,fwa:22,arm:10,car:6|8|Paris,Marseille,Lyon,Toulouse,Nice,Nantes,Strasbourg,Montpellier,Bordeaux,Lille,Rennes,Reims,Saint-Étienne,Le Havre,Toulon,Grenoble,Dijon,Angers,Nîmes,Brest,Le Mans,Amiens,Tours,Limoges,Clermont,Metz,Nancy,Lens,Lorient,Auxerre,Guingamp,Caen,Sochaux,Troyes,Ajaccio,Bastia,Valenciennes,Laval,Niort,Châteauroux,Rodez,Annecy,Quevilly,Dunkerque,Pau,Concarneau,Orléans,Versailles,Sedan,Créteil,Boulogne,Cholet,Martigues,Avranches,Bourg-en-Bresse,Villefranche,Épinal,Chambly,Beauvais,Colmar,Poitiers,Perpignan,Béziers,Avignon,Calais,Vannes,Saint-Malo,Valence,Cannes,Mulhouse,Besançon,Rouen,Fréjus,Le Puy,Granville,Fleury,Bergerac,Blois
+GEO|Georgia|UEFA|34|52|cauc|3|Tbilisi,Batumi,Kutaisi,Rustavi,Zugdidi,Gori,Poti,Telavi,Samtredia,Senaki,Zestaponi,Kobuleti
+GER|Germany|UEFA|90|86|de:78,tr:8,yu:6,fwa:8|8|Berlin,Hamburg,Munich,Cologne,Frankfurt,Stuttgart,Düsseldorf,Dortmund,Essen,Leipzig,Bremen,Dresden,Hanover,Nuremberg,Duisburg,Bochum,Wuppertal,Bielefeld,Bonn,Münster,Mannheim,Karlsruhe,Augsburg,Wiesbaden,Mönchengladbach,Gelsenkirchen,Kiel,Freiburg,Mainz,Rostock,Kassel,Halle,Magdeburg,Braunschweig,Paderborn,Darmstadt,Heidenheim,Regensburg,Ingolstadt,Fürth,Sandhausen,Osnabrück,Aachen,Oberhausen,Saarbrücken,Kaiserslautern,Würzburg,Ulm,Jena,Cottbus,Erfurt,Zwickau,Aue,Lübeck,Oldenburg,Meppen,Verl,Wolfsburg,Sinsheim,Leverkusen,Elversberg,Unterhaching,Worms,Offenbach,Trier,Koblenz,Siegen,Homburg,Pforzheim,Reutlingen,Chemnitz,Babelsberg,Hof,Bayreuth,Schweinfurt,Göttingen,Wolfenbüttel,Celle,Lüneburg,Flensburg,Rödinghausen,Wattenscheid,Velbert,Lippstadt
+GIB|Gibraltar|UEFA|12|14|en:60,es:40|9|Gibraltar,Europa Point,Catalan Bay,Westside,Lynx,Glacis,Mons Calpe,Bruno's,College,Gardiners
+GRE|Greece|UEFA|50|60|gr|8|Athens,Thessaloniki,Patras,Piraeus,Heraklion,Larissa,Volos,Ioannina,Kalamata,Chania,Tripoli,Xanthi,Lamia,Kavala,Serres,Drama,Agrinio,Veria,Kozani,Giannitsa
+HUN|Hungary|UEFA|42|60|hu|7|Budapest,Debrecen,Szeged,Miskolc,Pécs,Győr,Nyíregyháza,Kecskemét,Székesfehérvár,Szombathely,Zalaegerszeg,Paks,Kisvárda,Mezőkövesd,Diósgyőr,Újpest,Sopron,Vác,Békéscsaba,Siófok
+ISL|Iceland|UEFA|26|44|nord|4|Reykjavík,Kópavogur,Hafnarfjörður,Akureyri,Keflavík,Akranes,Garðabær,Mosfellsbær,Selfoss,Vestmannaeyjar,Grindavík,Ólafsvík
+ISR|Israel|UEFA|44|50|il|8|Tel Aviv,Jerusalem,Haifa,Beersheba,Netanya,Ashdod,Petah Tikva,Rishon LeZion,Herzliya,Ra'anana,Kiryat Shmona,Sakhnin,Hadera,Ashkelon,Bnei Yehuda,Nazareth
+ITA|Italy|UEFA|88|86|it:88,fwa:6,yu:6|8|Rome,Milan,Naples,Turin,Palermo,Genoa,Bologna,Florence,Bari,Catania,Venice,Verona,Messina,Padua,Trieste,Brescia,Parma,Taranto,Prato,Modena,Reggio Calabria,Reggio Emilia,Perugia,Livorno,Ravenna,Cagliari,Foggia,Rimini,Salerno,Ferrara,Sassari,Latina,Monza,Pescara,Bergamo,Vicenza,Lecce,Udine,Empoli,Cremona,Frosinone,Como,Sassuolo,Spezia,Ascoli,Cosenza,Cittadella,Pisa,Avellino,Ternana,Catanzaro,Crotone,Benevento,Pordenone,Alessandria,Novara,Piacenza,Mantova,Lucca,Siena,Arezzo,Carrara,Pistoia,Trapani,Potenza,Casertana,Castellammare,Monopoli,Picerno,Lumezzane,Legnago,Fermana,Gubbio,Riccione,Pontedera,Olbia,Torres,Sestri,Varese,Lecco,Pro Vercelli,Trento,Bolzano,Salò
+KAZ|Kazakhstan|UEFA|34|38|cas:70,slav:30|3|Astana,Almaty,Shymkent,Karaganda,Aktobe,Taraz,Pavlodar,Oskemen,Semey,Kostanay,Kyzylorda,Atyrau,Aktau,Turkistan
+KVX|Kosovo|UEFA|26|42|alb|8|Pristina,Prizren,Ferizaj,Peja,Gjakova,Gjilan,Mitrovica,Podujevo,Vushtrri,Suhareka,Drenas,Malisheva
+LVA|Latvia|UEFA|25|32|balt|3|Riga,Daugavpils,Liepāja,Jelgava,Jūrmala,Ventspils,Rēzekne,Valmiera,Ogre,Jēkabpils,Tukums,Salaspils
+LIE|Liechtenstein|UEFA|8|12|de|7|Vaduz,Schaan,Balzers,Triesen,Eschen,Ruggell,Mauren,Triesenberg
+LTU|Lithuania|UEFA|25|34|balt|3|Vilnius,Kaunas,Klaipėda,Šiauliai,Panevėžys,Alytus,Marijampolė,Mažeikiai,Jonava,Utena,Kėdainiai,Telšiai
+LUX|Luxembourg|UEFA|20|36|fr:50,de:30,pt:20|8|Luxembourg,Esch-sur-Alzette,Differdange,Dudelange,Ettelbruck,Diekirch,Wiltz,Pétange,Niederkorn,Mondorf,Hesperange,Strassen
+MLT|Malta|UEFA|20|24|it:50,en:50|8|Valletta,Birkirkara,Mosta,Qormi,Żabbar,Sliema,Hamrun,Marsaxlokk,Floriana,Gżira,Paola,Balzan,Naxxar,Żejtun
+MDA|Moldova|UEFA|24|28|ro:80,slav:20|7|Chișinău,Tiraspol,Bălți,Bender,Orhei,Cahul,Ungheni,Soroca,Comrat,Strășeni,Hîncești,Edineț
+MNE|Montenegro|UEFA|26|42|yu|8|Podgorica,Nikšić,Herceg Novi,Pljevlja,Bijelo Polje,Cetinje,Bar,Berane,Budva,Kotor,Ulcinj,Tivat
+NED|Netherlands|UEFA|70|84|nl:75,car:10,fwa:8,arm:7|8|Amsterdam,Rotterdam,The Hague,Utrecht,Eindhoven,Groningen,Tilburg,Almere,Breda,Nijmegen,Enschede,Arnhem,Haarlem,Zwolle,Heerenveen,Alkmaar,Leeuwarden,Maastricht,Venlo,Sittard,Deventer,Emmen,Waalwijk,Volendam,Den Bosch,Dordrecht,Helmond,Oss,Velsen,Kerkrade,Doetinchem,Apeldoorn,Roosendaal,Leiden
+MKD|North Macedonia|UEFA|28|40|yu:70,alb:30|8|Skopje,Bitola,Kumanovo,Prilep,Tetovo,Štip,Ohrid,Gostivar,Strumica,Veles,Kavadarci,Kočani
+NIR|Northern Ireland|UEFA|24|42|en|8|Belfast,Derry,Lisburn,Newry,Ballymena,Coleraine,Portadown,Larne,Lurgan,Dungannon,Carrick,Newtownabbey,Banbridge,Ballymoney
+NOR|Norway|UEFA|50|68|nord:90,fwa:10|3|Oslo,Bergen,Trondheim,Stavanger,Drammen,Fredrikstad,Kristiansand,Tromsø,Sandefjord,Bodø,Ålesund,Haugesund,Lillestrøm,Molde,Sarpsborg,Mjøndalen,Skien,Hamar,Kongsvinger,Sogndal,Start,Jerv,Raufoss,Ranheim,Skeid,Moss,Asker,Levanger
+POL|Poland|UEFA|50|68|wsl|7|Warsaw,Kraków,Łódź,Wrocław,Poznań,Gdańsk,Szczecin,Bydgoszcz,Lublin,Białystok,Katowice,Gdynia,Częstochowa,Radom,Rzeszów,Toruń,Kielce,Gliwice,Zabrze,Olsztyn,Bielsko-Biała,Bytom,Chorzów,Płock,Opole,Legnica,Lubin,Mielec,Łęczna,Sosnowiec,Tychy,Głogów,Nowy Sącz,Stalowa Wola,Puławy,Elbląg
+POR|Portugal|UEFA|76|86|pt:80,br:12,lusaf:8|8|Lisbon,Porto,Braga,Coimbra,Funchal,Setúbal,Guimarães,Aveiro,Faro,Viseu,Leiria,Barcelos,Famalicão,Vizela,Chaves,Arouca,Estoril,Portimão,Paços de Ferreira,Vila do Conde,Moreira de Cónegos,Tondela,Penafiel,Covilhã,Mafra,Oliveirense,Feirense,Torreense,Leixões,Felgueiras,Académica,Amadora,Alverca,Sintra,Belenenses
+IRL|Republic of Ireland|UEFA|24|50|en|3|Dublin,Cork,Limerick,Galway,Waterford,Drogheda,Dundalk,Sligo,Bray,Athlone,Longford,Wexford,Kerry,Letterkenny,Cobh,Ennis
+ROU|Romania|UEFA|45|56|ro|7|Bucharest,Cluj-Napoca,Timișoara,Iași,Constanța,Craiova,Brașov,Galați,Ploiești,Oradea,Brăila,Arad,Pitești,Sibiu,Bacău,Târgu Mureș,Baia Mare,Buzău,Botoșani,Suceava,Voluntari,Mioveni,Sfântu Gheorghe,Mediaș
+RUS|Russia|UEFA|55|58|slav|7|Moscow,Saint Petersburg,Novosibirsk,Yekaterinburg,Kazan,Nizhny Novgorod,Chelyabinsk,Samara,Omsk,Rostov,Ufa,Krasnoyarsk,Voronezh,Perm,Volgograd,Krasnodar,Saransk,Sochi,Grozny,Makhachkala,Orenburg,Tula,Khimki,Yaroslavl,Kaliningrad,Tomsk,Tyumen,Irkutsk,Khabarovsk,Vladivostok
+SMR|San Marino|UEFA|6|8|it|9|San Marino,Serravalle,Borgo Maggiore,Domagnano,Fiorentino,Acquaviva,Faetano,Chiesanuova,Montegiardino,Murata
+SCO|Scotland|UEFA|52|62|en|8|Glasgow,Edinburgh,Aberdeen,Dundee,Inverness,Perth,Kilmarnock,Motherwell,Paisley,Livingston,Hamilton,Ayr,Dunfermline,Falkirk,Greenock,Kirkcaldy,Arbroath,Airdrie,Dumfries,Stirling,Alloa,Montrose,Forfar,Peterhead,Elgin,Stranraer,Annan,Cowdenbeath,Brechin,Dingwall,Kelty,Edinburgh City,Bonnyrigg,East Kilbride
+SRB|Serbia|UEFA|45|64|yu|7|Belgrade,Novi Sad,Niš,Kragujevac,Subotica,Čačak,Novi Pazar,Kraljevo,Smederevo,Leskovac,Vršac,Zrenjanin,Bačka Topola,Ivanjica,Lučani,Užice,Kruševac,Šabac
+SVK|Slovakia|UEFA|40|56|wsl|7|Bratislava,Košice,Prešov,Žilina,Nitra,Banská Bystrica,Trnava,Trenčín,Martin,Poprad,Ružomberok,Dunajská Streda,Michalovce,Zlaté Moravce,Skalica,Podbrezová
+SVN|Slovenia|UEFA|36|54|yu|7|Ljubljana,Maribor,Celje,Kranj,Koper,Velenje,Novo Mesto,Ptuj,Domžale,Murska Sobota,Nova Gorica,Kidričevo
+ESP|Spain|UEFA|92|88|es:86,la:8,fwa:6|8|Madrid,Barcelona,Valencia,Seville,Zaragoza,Málaga,Murcia,Palma,Las Palmas,Bilbao,Alicante,Córdoba,Valladolid,Vigo,Gijón,Hospitalet,Vitoria,A Coruña,Granada,Elche,Oviedo,Badalona,Cartagena,Terrassa,Jerez,Sabadell,Móstoles,Santa Cruz,Pamplona,Almería,Alcalá,Fuenlabrada,Leganés,San Sebastián,Getafe,Burgos,Santander,Castellón,Albacete,Logroño,Badajoz,Salamanca,Huelva,Marbella,Lleida,Tarragona,León,Cádiz,Jaén,Ourense,Girona,Lugo,Cáceres,Ponferrada,Eibar,Huesca,Mirandés,Villarreal,Alcorcón,Majadahonda,Talavera,Ferrol,Algeciras,Linares,Ceuta,Melilla,Mérida,Zamora,Palencia,Segovia,Ávila,Toledo,Cuenca,Guadalajara,Teruel,Soria,Lorca,Écija,Ibiza,Olot
+SWE|Sweden|UEFA|50|66|nord:85,fwa:5,yu:5,ar:5|4|Stockholm,Gothenburg,Malmö,Uppsala,Västerås,Örebro,Linköping,Helsingborg,Jönköping,Norrköping,Lund,Umeå,Gävle,Borås,Södertälje,Eskilstuna,Halmstad,Växjö,Karlstad,Sundsvall,Kalmar,Östersund,Varberg,Degerfors,Sigtuna,Trelleborg,Landskrona,Falkenberg,Solna,Mjällby,Värnamo,Skövde
+SUI|Switzerland|UEFA|58|76|de:55,fr:25,it:10,yu:10|7|Zürich,Geneva,Basel,Lausanne,Bern,Winterthur,Lucerne,St. Gallen,Lugano,Biel,Thun,Sion,Aarau,Schaffhausen,Wil,Vaduz,Yverdon,Neuchâtel,Bellinzona,Chiasso,Kriens,Stade Nyonnais
+TUR|Türkiye|UEFA|66|70|tr|8|Istanbul,Ankara,İzmir,Bursa,Adana,Gaziantep,Konya,Antalya,Kayseri,Mersin,Eskişehir,Diyarbakır,Samsun,Denizli,Şanlıurfa,Malatya,Trabzon,Erzurum,Sivas,Rize,Kocaeli,Sakarya,Manisa,Alanya,Sarıyer,Esenyurt,Kartal,Bandırma,Bodrum,Giresun,Tuzla,Pendik,Aydın,Uşak
+UKR|Ukraine|UEFA|50|66|slav|7|Kyiv,Kharkiv,Odesa,Dnipro,Donetsk,Zaporizhzhia,Lviv,Kryvyi Rih,Mykolaiv,Mariupol,Luhansk,Vinnytsia,Poltava,Chernihiv,Kherson,Cherkasy,Sumy,Zhytomyr,Kropyvnytskyi,Rivne,Ternopil,Uzhhorod,Lutsk,Oleksandriya
+WAL|Wales|UEFA|22|56|en|8|Cardiff,Swansea,Newport,Wrexham,Barry,Bangor,Rhyl,Llanelli,Aberystwyth,Caernarfon,Connah's Quay,Newtown,Bala,Haverfordwest,Pontypridd,Merthyr
+# --- CONMEBOL ---
+ARG|Argentina|CONMEBOL|80|90|la:85,it:15|2|Buenos Aires,Avellaneda,La Plata,Rosario,Córdoba,Mendoza,Santa Fe,Tucumán,Mar del Plata,Lanús,Quilmes,Bahía Blanca,San Juan,Salta,Banfield,Victoria,Florencio Varela,Junín,Sarandí,Liniers,Parque Patricios,Núñez,La Boca,Boedo,Floresta,Paraná,Corrientes,Santiago del Estero,Jujuy,Neuquén,Rafaela,San Luis,Río Cuarto,Chacarita,Temperley,Morón,Ituzaingó,Merlo,Caseros,Almagro
+BOL|Bolivia|CONMEBOL|36|40|la|2|La Paz,Santa Cruz,Cochabamba,Sucre,Oruro,Potosí,Tarija,El Alto,Montero,Trinidad,Cobija,Yacuiba,Warnes,Quillacollo
+BRA|Brazil|CONMEBOL|82|90|br|2|São Paulo,Rio de Janeiro,Belo Horizonte,Porto Alegre,Salvador,Recife,Fortaleza,Curitiba,Goiânia,Belém,Manaus,Florianópolis,Natal,Maceió,João Pessoa,Campinas,Santos,Ribeirão Preto,Juiz de Fora,Londrina,Caxias do Sul,Chapecó,Criciúma,Joinville,Bragança Paulista,Mirassol,Novo Horizonte,Volta Redonda,Cuiabá,Campo Grande,Aracaju,Teresina,São Luís,Vitória,Pelotas,Santarém,Uberlândia,Sorocaba,Jundiaí,Piracicaba,Botucatu,Diadema,Barueri,Feira de Santana,Petrolina,Campina Grande,Ipatinga,Sete Lagoas,Varginha,Arapongas,Brasília,Palmas,Macapá,Boa Vista,Porto Velho,Rio Branco,Ponta Grossa,Cascavel,Maringá,Blumenau,Lajeado,Novo Hamburgo,São Bernardo,Santo André,Osasco,Guarulhos,Mogi Mirim,Americana,Araraquara,Bauru,Marília,Presidente Prudente
+CHI|Chile|CONMEBOL|46|60|la|2|Santiago,Valparaíso,Concepción,Viña del Mar,Antofagasta,Temuco,Rancagua,Talca,Arica,Iquique,La Serena,Coquimbo,Puerto Montt,Calama,Osorno,Chillán,Copiapó,Curicó,Quillota,San Felipe,La Calera,Puente Alto,Melipilla,Valdivia
+COL|Colombia|CONMEBOL|54|76|la|1|Bogotá,Medellín,Cali,Barranquilla,Cartagena,Bucaramanga,Cúcuta,Pereira,Manizales,Ibagué,Santa Marta,Pasto,Montería,Villavicencio,Neiva,Armenia,Tunja,Valledupar,Sincelejo,Popayán,Envigado,Itagüí,Rionegro,Palmira,Floridablanca,Soledad,Zipaquirá,Girardot
+ECU|Ecuador|CONMEBOL|50|70|la|2|Quito,Guayaquil,Cuenca,Santo Domingo,Machala,Manta,Portoviejo,Ambato,Riobamba,Loja,Esmeraldas,Ibarra,Latacunga,Babahoyo,Milagro,Sangolquí
+PAR|Paraguay|CONMEBOL|42|58|la|2|Asunción,Ciudad del Este,Luque,San Lorenzo,Capiatá,Lambaré,Fernando de la Mora,Limpio,Encarnación,Pedro Juan Caballero,Villarrica,Coronel Oviedo,Itauguá,Concepción
+PER|Peru|CONMEBOL|42|56|la|2|Lima,Arequipa,Trujillo,Chiclayo,Piura,Cusco,Iquitos,Huancayo,Tacna,Pucallpa,Juliaca,Ica,Cajamarca,Chimbote,Ayacucho,Huánuco,Callao,Moquegua,Puno,Sullana
+URU|Uruguay|CONMEBOL|50|78|la:90,it:10|2|Montevideo,Salto,Paysandú,Las Piedras,Rivera,Maldonado,Tacuarembó,Melo,Mercedes,Artigas,Minas,San José,Durazno,Florida,Colonia,Rocha,Treinta y Tres,Canelones
+VEN|Venezuela|CONMEBOL|38|54|la|2|Caracas,Maracaibo,Valencia,Barquisimeto,Maracay,Ciudad Guayana,Barcelona,Maturín,Puerto La Cruz,Mérida,San Cristóbal,Cumaná,Barinas,Puerto Ordaz,Acarigua,Guanare
+# --- CONCACAF ---
+AIA|Anguilla|CONCACAF|4|4|car|9|The Valley,Sandy Ground,Blowing Point,Island Harbour,East End,West End,North Hill,Stoney Ground
+ATG|Antigua and Barbuda|CONCACAF|10|16|car|9|St. John's,All Saints,Liberta,Potter's,Bolans,Parham,Codrington,English Harbour
+ARU|Aruba|CONCACAF|8|10|nl:50,la:50|9|Oranjestad,San Nicolaas,Noord,Santa Cruz,Paradera,Savaneta,Tanki Leendert,Pos Chiquito
+BAH|Bahamas|CONCACAF|6|6|car|9|Nassau,Freeport,West End,Marsh Harbour,Cooper's Town,George Town,Andros Town,Spanish Wells
+BRB|Barbados|CONCACAF|10|12|car|1|Bridgetown,Speightstown,Oistins,Holetown,Bathsheba,Six Cross Roads,Crane,Wildey
+BLZ|Belize|CONCACAF|12|16|la:60,car:40|8|Belize City,Belmopan,San Ignacio,Orange Walk,Dangriga,Corozal,Punta Gorda,Benque Viejo
+BER|Bermuda|CONCACAF|10|16|car|9|Hamilton,St. George's,Somerset,Devonshire,Pembroke,Paget,Warwick,Southampton
+VGB|British Virgin Islands|CONCACAF|4|4|car|9|Road Town,Spanish Town,East End,Cane Garden Bay,West End,Anegada
+CAN|Canada|CONCACAF|40|66|en:75,fr:15,car:10|4|Toronto,Montreal,Vancouver,Calgary,Edmonton,Ottawa,Winnipeg,Halifax,Hamilton,Victoria,Saskatoon,Regina,Quebec City,Langford,Kitchener,London,Windsor,Moncton
+CAY|Cayman Islands|CONCACAF|6|6|car|9|George Town,West Bay,Bodden Town,East End,North Side,Savannah
+CRC|Costa Rica|CONCACAF|42|56|la|7|San José,Alajuela,Heredia,Cartago,Liberia,Puntarenas,Limón,Pérez Zeledón,San Carlos,Guápiles,Grecia,Santa Ana,Turrialba,Desamparados
+CUB|Cuba|CONCACAF|16|26|la|2|Havana,Santiago de Cuba,Camagüey,Holguín,Santa Clara,Guantánamo,Pinar del Río,Cienfuegos,Matanzas,Bayamo,Las Tunas,Sancti Spíritus
+CUW|Curaçao|CONCACAF|12|36|nl:60,car:40|4|Willemstad,Barber,Sint Michiel,Santa Rosa,Soto,Tera Kora,Brievengat,Montaña
+DMA|Dominica|CONCACAF|6|8|car|9|Roseau,Portsmouth,Marigot,Berekua,Mahaut,Canefield
+DOM|Dominican Republic|CONCACAF|16|26|la|3|Santo Domingo,Santiago,La Vega,San Cristóbal,Puerto Plata,San Pedro,La Romana,Moca,Higüey,Bonao
+SLV|El Salvador|CONCACAF|30|36|la|7|San Salvador,Santa Ana,San Miguel,Soyapango,Santa Tecla,Usulután,Sonsonate,Zacatecoluca,Chalatenango,Ahuachapán,La Unión,Apopa
+GRN|Grenada|CONCACAF|6|10|car|9|St. George's,Gouyave,Grenville,Victoria,Sauteurs,Hillsborough
+GUA|Guatemala|CONCACAF|34|42|la|7|Guatemala City,Mixco,Villa Nueva,Quetzaltenango,Escuintla,Cobán,Mazatenango,Chiquimula,Zacapa,Antigua,Malacatán,Jutiapa
+GUY|Guyana|CONCACAF|10|22|car|4|Georgetown,Linden,New Amsterdam,Anna Regina,Bartica,Rose Hall,Skeldon,Lethem
+HAI|Haiti|CONCACAF|20|34|car:50,fr:50|3|Port-au-Prince,Cap-Haïtien,Gonaïves,Les Cayes,Jacmel,Saint-Marc,Pétion-Ville,Mirebalais,Léogâne,Hinche
+HON|Honduras|CONCACAF|36|44|la|7|Tegucigalpa,San Pedro Sula,La Ceiba,Choloma,El Progreso,Comayagua,Puerto Cortés,Danlí,Juticalpa,Siguatepeque,Olancho,Tela
+JAM|Jamaica|CONCACAF|24|50|car|9|Kingston,Montego Bay,Spanish Town,Portmore,May Pen,Mandeville,Ocho Rios,Savanna-la-Mar,Port Antonio,Falmouth,Linstead,Morant Bay
+MEX|Mexico|CONCACAF|70|72|la|7|Mexico City,Guadalajara,Monterrey,Puebla,Tijuana,León,Toluca,Querétaro,San Luis Potosí,Aguascalientes,Mazatlán,Pachuca,Torreón,Ciudad Juárez,Cancún,Morelia,Veracruz,Mérida,Tampico,Celaya,Oaxaca,Zacatecas,Tepic,Irapuato,Culiacán,Hermosillo,Chihuahua,Durango,Tlaxcala,Tapachula,Playa del Carmen,Cuernavaca
+MSR|Montserrat|CONCACAF|3|4|car|9|Brades,Little Bay,St. John's,Salem,Cudjoe Head,Davy Hill
+NCA|Nicaragua|CONCACAF|22|28|la|7|Managua,León,Masaya,Matagalpa,Chinandega,Estelí,Granada,Jinotega,Juigalpa,Diriamba
+PAN|Panama|CONCACAF|30|52|la:70,car:30|2|Panama City,Colón,San Miguelito,David,La Chorrera,Santiago,Chitré,Arraiján,Penonomé,Las Tablas
+PUR|Puerto Rico|CONCACAF|10|16|la|8|San Juan,Bayamón,Carolina,Ponce,Caguas,Guaynabo,Mayagüez,Arecibo,Humacao,Fajardo
+SKN|Saint Kitts and Nevis|CONCACAF|8|14|car|9|Basseterre,Charlestown,Sandy Point,Cayon,Dieppe Bay,Old Road
+LCA|Saint Lucia|CONCACAF|8|12|car|9|Castries,Vieux Fort,Soufrière,Gros Islet,Micoud,Dennery,Laborie
+VIN|Saint Vincent and the Grenadines|CONCACAF|8|12|car|9|Kingstown,Georgetown,Barrouallie,Layou,Chateaubelair,Calliaqua
+SUR|Suriname|CONCACAF|18|36|nl:50,car:50|9|Paramaribo,Lelydorp,Nieuw Nickerie,Moengo,Meerzorg,Albina,Brokopondo,Wageningen
+TRI|Trinidad and Tobago|CONCACAF|20|36|car|1|Port of Spain,San Fernando,Chaguanas,Arima,Point Fortin,Couva,Scarborough,Tunapuna,Sangre Grande,Princes Town
+TCA|Turks and Caicos Islands|CONCACAF|3|3|car|9|Cockburn Town,Providenciales,Cockburn Harbour,Bottle Creek,Kew,Five Cays
+USA|United States|CONCACAF|62|72|en:60,la:30,fwa:10|2|New York,Los Angeles,Chicago,Houston,Phoenix,Philadelphia,San Antonio,San Diego,Dallas,San Jose,Austin,Jacksonville,Columbus,Charlotte,Seattle,Denver,Washington,Boston,Nashville,Portland,Miami,Atlanta,Kansas City,Minneapolis,Salt Lake City,Cincinnati,Orlando,St. Louis,Sacramento,Pittsburgh,Louisville,Tampa,Indianapolis,Detroit,Memphis,Birmingham AL,Tulsa,Las Vegas,Albuquerque,El Paso,Hartford,Rhode Island,Raleigh,Oakland,Colorado Springs,Monterey Bay,Charleston,Richmond,Greenville,Chattanooga
+VIR|US Virgin Islands|CONCACAF|3|3|car|9|Charlotte Amalie,Christiansted,Frederiksted,Cruz Bay,Anna's Retreat,Coral Bay
+# --- CAF ---
+ALG|Algeria|CAF|46|70|arm|8|Algiers,Oran,Constantine,Annaba,Blida,Batna,Sétif,Sidi Bel Abbès,Biskra,Tébessa,Tlemcen,Béjaïa,Tizi Ouzou,Chlef,Mostaganem,El Eulma,Bordj Bou Arréridj,Médéa,Skikda,Khenchela,Saïda,Relizane,Mascara,Ouargla,Ghardaïa,Tiaret,Jijel,Bou Saâda,El Harrach,Rouiba,Kouba,Bab El Oued,Mila,Akbou,Chelghoum Laïd,Aïn M'lila,Guelma,Souk Ahras,Laghouat,Djelfa,Béchar,Adrar,Tamanrasset,M'Sila,Bordj Menaïel,Boufarik,Kolea,Arzew,Témouchent,Nedroma
+ANG|Angola|CAF|30|42|pt:60,saf:40|9|Luanda,Huambo,Lobito,Benguela,Lubango,Cabinda,Malanje,Uíge,Namibe,Soyo,Saurimo,Kuito
+BEN|Benin|CAF|24|42|fwa|11|Cotonou,Porto-Novo,Parakou,Abomey-Calavi,Djougou,Bohicon,Natitingou,Lokossa,Ouidah,Kandi
+BOT|Botswana|CAF|22|30|saf|8|Gaborone,Francistown,Molepolole,Maun,Serowe,Selebi-Phikwe,Kanye,Mahalapye,Mochudi,Lobatse,Palapye,Jwaneng
+BFA|Burkina Faso|CAF|26|54|fwa|10|Ouagadougou,Bobo-Dioulasso,Koudougou,Ouahigouya,Banfora,Kaya,Tenkodogo,Fada N'gourma,Dédougou,Dori
+BDI|Burundi|CAF|20|30|eaf|8|Bujumbura,Gitega,Ngozi,Muyinga,Ruyigi,Kayanza,Rumonge,Bururi,Makamba,Cibitoke
+CMR|Cameroon|CAF|36|62|fwa|10|Douala,Yaoundé,Garoua,Bamenda,Bafoussam,Maroua,Ngaoundéré,Bertoua,Limbe,Kumba,Buea,Ebolowa,Edéa,Dschang
+CPV|Cape Verde|CAF|20|52|pt:70,lusaf:30|11|Praia,Mindelo,Santa Maria,Assomada,Espargos,Porto Novo,Tarrafal,São Filipe,Ribeira Grande,Sal Rei
+CTA|Central African Republic|CAF|12|28|fwa|3|Bangui,Bimbo,Berbérati,Carnot,Bambari,Bouar,Bossangoa,Bria
+CHA|Chad|CAF|10|20|fwa:60,ar:40|11|N'Djamena,Moundou,Sarh,Abéché,Kélo,Koumra,Pala,Am Timan,Bongor,Mongo
+COM|Comoros|CAF|12|34|ar:50,eaf:50|10|Moroni,Mutsamudu,Fomboni,Domoni,Tsémbéhou,Mitsamiouli,Ouani,Sima
+CGO|Congo|CAF|22|36|fwa|11|Brazzaville,Pointe-Noire,Dolisie,Nkayi,Owando,Ouesso,Madingou,Impfondo,Sibiti,Mossendjo
+COD|DR Congo|CAF|40|62|fwa|8|Kinshasa,Lubumbashi,Mbuji-Mayi,Kananga,Kisangani,Bukavu,Goma,Likasi,Kolwezi,Tshikapa,Matadi,Mbandaka,Kikwit,Uvira,Butembo,Kindu
+DJI|Djibouti|CAF|6|10|ar:50,eaf:50|11|Djibouti City,Ali Sabieh,Tadjourah,Obock,Dikhil,Arta,Balbala,Holhol
+EGY|Egypt|CAF|56|66|ar|8|Cairo,Alexandria,Giza,Port Said,Suez,Mansoura,Ismailia,Tanta,Zagazig,Asyut,Faiyum,Damanhur,Minya,Aswan,Luxor,Sohag,Mahalla,Damietta,Banha,Kafr El Sheikh,Beni Suef,Qena,6th of October,El Gouna,Sharm El Sheikh,Arish
+EQG|Equatorial Guinea|CAF|16|36|fwa:70,es:30|10|Malabo,Bata,Ebebiyín,Mongomo,Aconibe,Luba,Evinayong,Añisok,Mbini,Riaba
+ERI|Eritrea|CAF|6|12|eaf|3|Asmara,Keren,Massawa,Assab,Mendefera,Barentu,Adi Keyh,Dekemhare
+SWZ|Eswatini|CAF|14|20|saf|8|Mbabane,Manzini,Lobamba,Siteki,Nhlangano,Piggs Peak,Big Bend,Matsapha,Hlathikulu,Simunye
+ETH|Ethiopia|CAF|24|32|eaf|10|Addis Ababa,Dire Dawa,Mekelle,Gondar,Adama,Hawassa,Bahir Dar,Jimma,Dessie,Jijiga,Shashamane,Bishoftu,Sodo,Arba Minch,Hosaena,Harar
+GAB|Gabon|CAF|20|46|fwa|9|Libreville,Port-Gentil,Franceville,Oyem,Moanda,Mouila,Lambaréné,Tchibanga,Koulamoutou,Makokou
+GAM|Gambia|CAF|16|38|waf|11|Banjul,Serekunda,Brikama,Bakau,Farafenni,Lamin,Basse,Gunjur,Soma,Bansang
+GHA|Ghana|CAF|36|62|waf|9|Accra,Kumasi,Tamale,Sekondi-Takoradi,Cape Coast,Obuasi,Tema,Koforidua,Sunyani,Ho,Wa,Techiman,Bolgatanga,Nkawkaw,Berekum,Dormaa,Tarkwa,Winneba
+GUI|Guinea|CAF|24|46|fwa|11|Conakry,Nzérékoré,Kankan,Kindia,Labé,Mamou,Boké,Kissidougou,Siguiri,Guéckédou,Faranah,Kamsar
+GNB|Guinea-Bissau|CAF|12|30|pt:50,lusaf:50|11|Bissau,Bafatá,Gabú,Bissorã,Bolama,Cacheu,Catió,Farim,Canchungo,Buba
+CIV|Ivory Coast|CAF|38|72|fwa|10|Abidjan,Bouaké,Daloa,Yamoussoukro,San-Pédro,Korhogo,Man,Divo,Gagnoa,Abengourou,Anyama,Agboville,Grand-Bassam,Soubré,Séguéla,Bondoukou
+KEN|Kenya|CAF|26|38|eaf|8|Nairobi,Mombasa,Kisumu,Nakuru,Eldoret,Thika,Machakos,Kakamega,Nyeri,Kericho,Malindi,Kitale,Meru,Bungoma,Embu,Homa Bay
+LES|Lesotho|CAF|10|18|saf|8|Maseru,Teyateyaneng,Mafeteng,Hlotse,Mohale's Hoek,Maputsoe,Qacha's Nek,Quthing,Butha-Buthe,Mokhotlong
+LBR|Liberia|CAF|14|26|waf|2|Monrovia,Gbarnga,Kakata,Bensonville,Harper,Voinjama,Buchanan,Zwedru,Ganta,Sanniquellie
+LBY|Libya|CAF|30|38|arm:60,ar:40|9|Tripoli,Benghazi,Misrata,Bayda,Zawiya,Zliten,Tobruk,Sabha,Ajdabiya,Sirte,Derna,Gharyan,Khoms,Sabratha
+MAD|Madagascar|CAF|18|34|eaf:60,fr:40|10|Antananarivo,Toamasina,Antsirabe,Fianarantsoa,Mahajanga,Toliara,Antsiranana,Ambovombe,Morondava,Ambositra
+MWI|Malawi|CAF|18|26|saf|4|Lilongwe,Blantyre,Mzuzu,Zomba,Kasungu,Mangochi,Karonga,Salima,Nkhotakota,Liwonde,Dedza,Mzimba
+MLI|Mali|CAF|28|64|fwa|11|Bamako,Sikasso,Mopti,Koutiala,Kayes,Ségou,Gao,Kati,Tombouctou,San,Koulikoro,Bougouni,Kita,Nioro
+MTN|Mauritania|CAF|18|38|arm|11|Nouakchott,Nouadhibou,Kiffa,Kaédi,Zouérat,Rosso,Atar,Néma,Sélibaby,Aleg
+MRI|Mauritius|CAF|10|16|fr:40,sas:60|9|Port Louis,Curepipe,Vacoas,Quatre Bornes,Rose Hill,Beau Bassin,Mahébourg,Goodlands,Triolet,Flacq
+MAR|Morocco|CAF|56|80|arm|8|Casablanca,Rabat,Fez,Marrakesh,Tangier,Agadir,Meknès,Oujda,Kenitra,Tétouan,Safi,Mohammedia,El Jadida,Khouribga,Béni Mellal,Nador,Taza,Settat,Berkane,Larache,Ksar El Kébir,Khemisset,Guelmim,Errachidia,Laayoune,Dakhla,Salé,Témara,Sidi Kacem,Youssoufia,Tiznit,Ouarzazate,Al Hoceima,Fquih Ben Salah
+MOZ|Mozambique|CAF|20|32|pt:40,saf:60|3|Maputo,Matola,Beira,Nampula,Chimoio,Quelimane,Tete,Lichinga,Pemba,Xai-Xai,Inhambane,Nacala
+NAM|Namibia|CAF|14|30|saf|9|Windhoek,Walvis Bay,Swakopmund,Rundu,Oshakati,Rehoboth,Katima Mulilo,Otjiwarongo,Keetmanshoop,Ondangwa,Okahandja,Tsumeb
+NIG|Niger|CAF|12|24|fwa|11|Niamey,Zinder,Maradi,Agadez,Tahoua,Dosso,Arlit,Birni-N'Konni,Tillabéri,Diffa
+NGA|Nigeria|CAF|38|70|waf|9|Lagos,Kano,Ibadan,Abuja,Port Harcourt,Benin City,Kaduna,Enugu,Jos,Ilorin,Aba,Onitsha,Warri,Owerri,Uyo,Calabar,Abeokuta,Akure,Bauchi,Katsina,Sokoto,Maiduguri,Makurdi,Lafia,Ikenne,Umuahia,Ilesa,Oyo
+RWA|Rwanda|CAF|22|32|eaf|9|Kigali,Butare,Gitarama,Ruhengeri,Gisenyi,Byumba,Cyangugu,Kibuye,Rwamagana,Nyagatare
+STP|São Tomé and Príncipe|CAF|6|8|pt:50,lusaf:50|9|São Tomé,Santo António,Neves,Santana,Trindade,Guadalupe,Pantufo,Angolares
+SEN|Senegal|CAF|32|78|fwa|11|Dakar,Touba,Thiès,Rufisque,Kaolack,Saint-Louis,Ziguinchor,Mbour,Diourbel,Louga,Tambacounda,Kolda,Pikine,Guédiawaye,Mbao,Richard-Toll
+SEY|Seychelles|CAF|6|8|fr:50,eaf:50|3|Victoria,Anse Boileau,Beau Vallon,Takamaka,Cascade,Baie Lazare,La Digue,Praslin
+SLE|Sierra Leone|CAF|14|30|waf|3|Freetown,Bo,Kenema,Makeni,Koidu,Port Loko,Lunsar,Kabala,Waterloo,Magburaka
+SOM|Somalia|CAF|6|8|eaf:50,ar:50|11|Mogadishu,Hargeisa,Kismayo,Baidoa,Berbera,Bosaso,Garowe,Galkayo,Beledweyne,Merca
+RSA|South Africa|CAF|50|58|saf|8|Johannesburg,Cape Town,Durban,Pretoria,Soweto,Port Elizabeth,Bloemfontein,East London,Polokwane,Nelspruit,Pietermaritzburg,Kimberley,Rustenburg,Witbank,Sekhukhune,Tembisa,Thohoyandou,Richards Bay,Stellenbosch,Mthatha,Sasolburg,Welkom,Vereeniging,Bethlehem
+SSD|South Sudan|CAF|8|16|eaf|3|Juba,Wau,Malakal,Yei,Aweil,Bor,Rumbek,Torit,Yambio,Kuajok
+SDN|Sudan|CAF|26|32|ar|8|Khartoum,Omdurman,Port Sudan,Kassala,El Obeid,Nyala,Wad Madani,Gedaref,Atbara,Kosti,El Fasher,Dongola
+TAN|Tanzania|CAF|30|34|eaf|8|Dar es Salaam,Mwanza,Arusha,Dodoma,Mbeya,Morogoro,Tanga,Zanzibar,Kigoma,Moshi,Tabora,Songea,Iringa,Shinyanga,Singida,Bukoba
+TOG|Togo|CAF|14|34|fwa|10|Lomé,Sokodé,Kara,Kpalimé,Atakpamé,Dapaong,Tsévié,Aného,Bassar,Notsé
+TUN|Tunisia|CAF|48|62|arm|8|Tunis,Sfax,Sousse,Kairouan,Bizerte,Gabès,Ariana,Gafsa,Monastir,Ben Arous,Kasserine,Médenine,Nabeul,Béja,Jendouba,Mahdia,Zarzis,Métlaoui,Hammam-Lif,Le Kram,Tataouine,Siliana,Tozeur,Ben Guerdane
+UGA|Uganda|CAF|24|38|eaf|8|Kampala,Gulu,Lira,Mbarara,Jinja,Mbale,Entebbe,Masaka,Arua,Kasese,Hoima,Soroti,Fort Portal,Busia
+ZAM|Zambia|CAF|26|42|saf|8|Lusaka,Kitwe,Ndola,Kabwe,Chingola,Mufulira,Livingstone,Luanshya,Chipata,Kasama,Solwezi,Mansa,Kafue,Choma
+ZIM|Zimbabwe|CAF|24|36|saf|3|Harare,Bulawayo,Chitungwiza,Mutare,Gweru,Kwekwe,Kadoma,Masvingo,Chinhoyi,Marondera,Norton,Bindura,Hwange,Zvishavane
+# --- AFC ---
+AFG|Afghanistan|AFC|8|20|ir|8|Kabul,Kandahar,Herat,Mazar-i-Sharif,Jalalabad,Kunduz,Ghazni,Bamyan,Khost,Pul-e-Khumri
+AUS|Australia|AFC|46|66|en:85,yu:5,it:5,eaf:5|10|Sydney,Melbourne,Brisbane,Perth,Adelaide,Gold Coast,Newcastle,Canberra,Wollongong,Hobart,Geelong,Townsville,Cairns,Darwin,Sunshine Coast,Wagga Wagga,Campbelltown,Parramatta,Ballarat,Launceston,Bendigo,Toowoomba
+BHR|Bahrain|AFC|24|40|ar|9|Manama,Riffa,Muharraq,Hamad Town,A'ali,Isa Town,Sitra,Budaiya,Jidhafs,Hidd
+BAN|Bangladesh|AFC|14|18|sas|10|Dhaka,Chittagong,Khulna,Rajshahi,Sylhet,Rangpur,Mymensingh,Comilla,Narayanganj,Gazipur,Barisal,Jessore
+BHU|Bhutan|AFC|6|8|sas|4|Thimphu,Phuntsholing,Paro,Gelephu,Samdrup Jongkhar,Wangdue,Punakha,Trongsa
+BRU|Brunei|AFC|6|8|sea|5|Bandar Seri Begawan,Kuala Belait,Seria,Tutong,Bangar,Muara,Jerudong,Gadong
+CAM|Cambodia|AFC|14|14|sea|3|Phnom Penh,Siem Reap,Battambang,Sihanoukville,Kampong Cham,Kampot,Takeo,Svay Rieng,Poipet,Kratie
+CHN|China PR|AFC|50|44|cn|3|Shanghai,Beijing,Guangzhou,Shenzhen,Chengdu,Wuhan,Tianjin,Chongqing,Hangzhou,Nanjing,Shandong,Dalian,Changchun,Qingdao,Henan,Meizhou,Cangzhou,Shenyang,Xi'an,Kunming,Xiamen,Suzhou,Nantong,Harbin,Taiyuan,Changsha,Hefei,Shijiazhuang,Guiyang,Zibo,Yanbian,Dongguan
+TPE|Chinese Taipei|AFC|10|16|cn|4|Taipei,Kaohsiung,Taichung,Tainan,Taoyuan,Hsinchu,Keelung,Chiayi,Hualien,Pingtung
+GUM|Guam|AFC|4|6|pac:50,en:50|9|Hagåtña,Dededo,Tamuning,Yigo,Mangilao,Barrigada,Santa Rita,Agat
+HKG|Hong Kong|AFC|18|24|cn|9|Hong Kong,Kowloon,Tsuen Wan,Sha Tin,Tuen Mun,Yuen Long,Tai Po,Sham Shui Po,Eastern,Southern,Sai Kung,Wong Tai Sin
+IND|India|AFC|30|26|sas|9|Mumbai,Delhi,Bengaluru,Kolkata,Chennai,Hyderabad,Goa,Kochi,Guwahati,Jamshedpur,Bhubaneswar,Shillong,Imphal,Aizawl,Pune,Ludhiana,Jalandhar,Siliguri,Kozhikode,Thiruvananthapuram,Gangtok,Margao
+IDN|Indonesia|AFC|34|32|sea|8|Jakarta,Surabaya,Bandung,Medan,Semarang,Makassar,Palembang,Malang,Yogyakarta,Bali,Padang,Pekanbaru,Balikpapan,Samarinda,Jayapura,Banjarmasin,Solo,Tangerang,Bekasi,Madura,Kediri,Sleman
+IRN|Iran|AFC|50|68|ir|8|Tehran,Mashhad,Isfahan,Karaj,Shiraz,Tabriz,Qom,Ahvaz,Kermanshah,Urmia,Rasht,Zahedan,Arak,Bandar Abbas,Yazd,Ardabil,Kerman,Hamadan,Sirjan,Abadan,Qazvin,Khorramabad
+IRQ|Iraq|AFC|34|50|ar|9|Baghdad,Basra,Mosul,Erbil,Najaf,Karbala,Sulaymaniyah,Kirkuk,Nasiriyah,Amarah,Duhok,Diwaniyah,Kut,Hillah,Ramadi,Samawa
+JPN|Japan|AFC|64|80|jp|2|Tokyo,Yokohama,Osaka,Nagoya,Sapporo,Fukuoka,Kobe,Kawasaki,Kyoto,Saitama,Hiroshima,Sendai,Chiba,Kitakyushu,Niigata,Hamamatsu,Kumamoto,Okayama,Shizuoka,Kagoshima,Kashima,Kashiwa,Iwata,Shimizu,Tokushima,Kofu,Mito,Machida,Oita,Nagasaki,Matsumoto,Kanazawa,Toyama,Gifu,Tochigi,Gunma,Ehime,Tottori,Akita,Yamagata,Iwaki,Sagamihara,Fujieda,Numazu,Kitakami,Imabari,Miyazaki,Naha
+JOR|Jordan|AFC|28|48|ar|9|Amman,Zarqa,Irbid,Russeifa,Aqaba,Madaba,Salt,Mafraq,Jerash,Karak,Ramtha,Ma'an
+PRK|Korea DPR|AFC|20|30|kr|4|Pyongyang,Hamhung,Chongjin,Nampo,Wonsan,Sinuiju,Kaesong,Haeju,Kanggye,Sariwon
+KOR|Korea Republic|AFC|58|72|kr|3|Seoul,Busan,Incheon,Daegu,Daejeon,Gwangju,Ulsan,Suwon,Jeonju,Pohang,Jeju,Gimcheon,Seongnam,Gangwon,Anyang,Bucheon,Gimpo,Cheonan,Asan,Ansan,Gyeongnam,Chungbuk,Hwaseong,Paju
+KUW|Kuwait|AFC|24|32|ar|9|Kuwait City,Hawalli,Salmiya,Jahra,Farwaniya,Fahaheel,Mubarak Al-Kabeer,Mangaf,Abdullah Al-Salem,Sulaibikhat
+KGZ|Kyrgyzstan|AFC|16|32|cas|4|Bishkek,Osh,Jalal-Abad,Karakol,Tokmok,Uzgen,Naryn,Talas,Kara-Balta,Balykchy
+LAO|Laos|AFC|8|10|sea|2|Vientiane,Pakse,Savannakhet,Luang Prabang,Thakhek,Xam Neua,Phonsavan,Muang Xay
+LBN|Lebanon|AFC|22|34|ar|9|Beirut,Tripoli,Sidon,Tyre,Jounieh,Zahle,Baalbek,Byblos,Nabatieh,Aley
+MAC|Macau|AFC|6|6|cn|2|Macau,Taipa,Coloane,Cotai,Ka-Ho,Patane
+MAS|Malaysia|AFC|28|30|sea|2|Kuala Lumpur,Johor Bahru,Penang,Ipoh,Shah Alam,Kuching,Kota Kinabalu,Kuantan,Alor Setar,Kota Bharu,Malacca,Seremban,Kuala Terengganu,Petaling Jaya
+MDV|Maldives|AFC|10|12|sas|3|Malé,Addu City,Fuvahmulah,Kulhudhuffushi,Thinadhoo,Naifaru,Hithadhoo,Eydhafushi
+MNG|Mongolia|AFC|8|10|cas|4|Ulaanbaatar,Erdenet,Darkhan,Choibalsan,Mörön,Khovd,Ölgii,Bayankhongor
+MYA|Myanmar|AFC|18|20|sea|5|Yangon,Mandalay,Naypyidaw,Mawlamyine,Bago,Pathein,Monywa,Sittwe,Taunggyi,Myitkyina
+NEP|Nepal|AFC|10|14|sas|9|Kathmandu,Pokhara,Lalitpur,Biratnagar,Bharatpur,Birgunj,Butwal,Dharan,Bhaktapur,Hetauda
+OMA|Oman|AFC|24|42|ar|9|Muscat,Seeb,Salalah,Sohar,Nizwa,Sur,Ibri,Buraimi,Rustaq,Khasab,Bahla,Saham
+PAK|Pakistan|AFC|10|14|sas|9|Karachi,Lahore,Faisalabad,Rawalpindi,Gujranwala,Peshawar,Multan,Hyderabad,Islamabad,Quetta,Sialkot,Bahawalpur
+PLE|Palestine|AFC|18|36|ar|9|Gaza,Hebron,Nablus,Ramallah,Jenin,Bethlehem,Khan Yunis,Rafah,Tulkarm,Qalqilya,Jericho,Al-Bireh
+PHI|Philippines|AFC|16|20|sea:70,es:15,en:15|3|Manila,Quezon City,Cebu,Davao,Iloilo,Bacolod,Cagayan de Oro,Zamboanga,Makati,Taguig,Baguio,Laguna
+QAT|Qatar|AFC|46|50|ar|8|Doha,Al Rayyan,Al Wakrah,Al Khor,Umm Salal,Al Shahaniya,Dukhan,Mesaieed,Al Ruwais,Al Kharaitiyat,Al Shamal,Lusail,Mesaimeer,Al Markhiya
+KSA|Saudi Arabia|AFC|66|56|ar|8|Riyadh,Jeddah,Mecca,Medina,Dammam,Taif,Tabuk,Buraidah,Khobar,Abha,Hail,Najran,Jizan,Al-Ahsa,Qatif,Unaizah,Khamis Mushait,Al Kharj,Yanbu,Jubail,Hafar Al-Batin,Al Rass,Sakaka,Al Bukayriyah
+SGP|Singapore|AFC|18|20|sea:40,cn:40,sas:20|2|Singapore,Tampines,Jurong,Woodlands,Hougang,Geylang,Balestier,Tanjong Pagar,Bedok,Toa Payoh
+SRI|Sri Lanka|AFC|8|10|sas|4|Colombo,Kandy,Galle,Jaffna,Negombo,Batticaloa,Trincomalee,Kurunegala,Matara,Anuradhapura
+SYR|Syria|AFC|24|40|ar|9|Damascus,Aleppo,Homs,Latakia,Hama,Deir ez-Zor,Raqqa,Tartus,Idlib,Daraa,Qamishli,Jableh
+TJK|Tajikistan|AFC|16|36|ir|3|Dushanbe,Khujand,Kulob,Bokhtar,Istaravshan,Vahdat,Konibodom,Tursunzoda,Isfara,Panjakent
+THA|Thailand|AFC|34|36|th|8|Bangkok,Buriram,Chiang Mai,Chonburi,Nakhon Ratchasima,Khon Kaen,Udon Thani,Pattaya,Rayong,Ratchaburi,Nakhon Pathom,Suphanburi,Sukhothai,Lamphun,Uthai Thani,Prachuap,Nongbua,Trat,Phuket,Songkhla
+TLS|Timor-Leste|AFC|4|6|sea:70,pt:30|4|Dili,Baucau,Maliana,Suai,Liquiçá,Ermera,Same,Viqueque
+TKM|Turkmenistan|AFC|16|26|cas|3|Ashgabat,Türkmenabat,Daşoguz,Mary,Balkanabat,Türkmenbaşy,Tejen,Abadan,Serdar,Bayramaly
+UAE|United Arab Emirates|AFC|50|46|ar|8|Abu Dhabi,Dubai,Sharjah,Al Ain,Ajman,Ras Al Khaimah,Fujairah,Umm Al Quwain,Khor Fakkan,Dibba,Kalba,Hatta,Al Dhafra,Baniyas
+UZB|Uzbekistan|AFC|38|56|cas|3|Tashkent,Samarkand,Namangan,Andijan,Bukhara,Fergana,Qarshi,Nukus,Kokand,Termez,Jizzakh,Navoiy,Olmaliq,Shurtan,Guliston,Chirchiq
+VIE|Vietnam|AFC|30|32|vn|2|Hanoi,Ho Chi Minh City,Hai Phong,Da Nang,Can Tho,Bien Hoa,Thanh Hoa,Nam Dinh,Quang Ninh,Binh Duong,Nghe An,Hue,Quy Nhon,Pleiku,Ha Tinh,Khanh Hoa
+YEM|Yemen|AFC|8|20|ar|10|Sana'a,Aden,Taiz,Al Hudaydah,Ibb,Mukalla,Dhamar,Seiyun,Hajjah,Amran
+# --- OFC ---
+ASA|American Samoa|OFC|3|3|pac|2|Pago Pago,Tafuna,Leone,Faleniu,Aua,Nu'uuli,Vaitogi,Ili'ili
+COK|Cook Islands|OFC|3|4|pac|2|Avarua,Arorangi,Titikaveka,Ngatangiia,Matavera,Nikao,Tupapa,Puaikura
+FIJ|Fiji|OFC|14|18|pac:70,sas:30|2|Suva,Lautoka,Nadi,Labasa,Ba,Rewa,Navua,Tavua,Nadroga,Savusavu,Rakiraki,Nasinu
+NCL|New Caledonia|OFC|12|20|fr:50,pac:50|3|Nouméa,Mont-Dore,Dumbéa,Païta,Koné,Lifou,Maré,Poindimié,Bourail,Thio
+NZL|New Zealand|OFC|22|48|en:90,pac:10|10|Auckland,Wellington,Christchurch,Hamilton,Tauranga,Dunedin,Palmerston North,Napier,Nelson,Rotorua,New Plymouth,Whangarei,Invercargill,Waitakere,Gisborne,Timaru
+PNG|Papua New Guinea|OFC|10|14|pac|2|Port Moresby,Lae,Mount Hagen,Madang,Kokopo,Goroka,Wewak,Popondetta,Arawa,Kimbe
+SAM|Samoa|OFC|4|4|pac|2|Apia,Vaitele,Faleula,Siusega,Malie,Vaiusu,Lufilufi,Salelologa
+SOL|Solomon Islands|OFC|12|18|pac|2|Honiara,Auki,Gizo,Buala,Kirakira,Tulagi,Noro,Munda,Malu'u,Lata
+TAH|Tahiti|OFC|12|16|fr:50,pac:50|9|Papeete,Faaa,Punaauia,Pirae,Mahina,Paea,Arue,Taravao,Uturoa,Moorea
+TGA|Tonga|OFC|3|4|pac|2|Nuku'alofa,Neiafu,Haveluloto,Vaini,Pangai,Ohonua,Kolonga,Ha'ateiho
+VAN|Vanuatu|OFC|10|14|pac|2|Port Vila,Luganville,Norsup,Isangel,Lakatoro,Sola,Port Olry,Lenakel

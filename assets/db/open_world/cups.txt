@@ -1,0 +1,23 @@
+# Domestic cups. Format: CODE|Cup name|Super cup name|Tiers included (0 = all)
+ENG|FA Cup|Community Shield|0
+ESP|Copa del Rey|Supercopa|0
+GER|DFB-Pokal|Supercup|0
+ITA|Coppa Italia|Supercoppa|2
+FRA|Coupe de France|Trophée des Champions|0
+POR|Taça de Portugal|Supertaça|0
+NED|KNVB Beker|Johan Cruijff Schaal|0
+BEL|Belgian Cup|Super Cup|0
+TUR|Turkish Cup|Super Cup|0
+SCO|Scottish Cup|Super Cup|0
+BRA|Copa do Brasil|Supercopa do Brasil|0
+ARG|Copa Argentina|Supercopa Argentina|0
+MEX|Copa MX|Campeón de Campeones|0
+USA|U.S. Open Cup|Super Cup|0
+JPN|Emperor's Cup|Super Cup|0
+KOR|Korea Cup|Super Cup|0
+KSA|King's Cup|Super Cup|0
+ALG|Coupe d'Algérie|Supercoupe d'Algérie|0
+MAR|Coupe du Trône|Super Coupe|0
+TUN|Coupe de Tunisie|Supercoupe|0
+EGY|Egypt Cup|Egyptian Super Cup|0
+RSA|Nedbank Cup|Super Cup|0
